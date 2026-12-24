@@ -1,6 +1,6 @@
 {
   "name": "sebit-web",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "private": true,
   "type": "module",
   "description": "SEBIT Solutions s.r.o. — web sebit.cz (Astro, SEBIT Design System)",

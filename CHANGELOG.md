@@ -8,6 +8,11 @@ Every PR adds one section here **and** bumps `version` in `package.json` (`npm r
 
 Groups: `### Added`, `### Changed`, `### Fixed`, `### Removed`, `### Security`. Write for whoever reads the history next: what changed on the site and why, not which files moved. Released sections are never rewritten.
 
+## [2.1.1] — 2026-12-24
+
+### Changed
+- Maintainers only, nothing changes for visitors: a `verify` skill for Claude Code (`.claude/skills/verify/`) records how to check a change to the site before a PR — `npm run verify`, a browser pass, and why the brief form must not be submitted.
+
 ## [2.1.0] — 2026-11-13
 
 ### Changed
